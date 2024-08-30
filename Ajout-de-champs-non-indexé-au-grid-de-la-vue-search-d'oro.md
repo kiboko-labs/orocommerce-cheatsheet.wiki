@@ -1,5 +1,9 @@
 ### Pour ajouter des champs au grid de la vue search d'oro :
 
+### /!\ Mise en garde :
+
+Le grid de la vue search d'oro contient souvent beaucoup de produit, il est ici extrêmement déconseillé de faire appel à doctrine ou tout autre processus un peu lourd qui pourrait ralentir ou faire crash la prod à cause des performances.
+
 ### 1. Créer une class Listener avec la méthode onPreBuild :
 
 Via cet événement on peut intercepter la configuration dud atagrid et ajouter de nouveaux champs autorisés avec leur type.
